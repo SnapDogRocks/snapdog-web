@@ -16,7 +16,7 @@ const updated = 'December 16, 2026';
     <title>Privacy Policy — SnapDog</title>
     <meta
       name="description"
-      content="Privacy Policy for SnapDog Client, snapdog.cc, and SnapDog downloads."
+      content="Privacy Policy for the SnapDog apps, snapdog.cc, and SnapDog downloads."
     />
   </head>
   <body class="min-h-screen bg-[#0a0a0a] text-neutral-200 selection:bg-amber-500/20 selection:text-amber-200">
@@ -38,7 +38,8 @@ const updated = 'December 16, 2026';
         <p class="mt-3">
           SnapDog is designed to work without accounts, analytics, advertising, tracking, or crash-reporting SDKs.
           In normal use, SnapDogRocks does not receive your room names, server addresses, API keys, playback state,
-          music metadata, or settings. The app talks to the SnapDog server you choose.
+          music metadata, or settings. On Apple devices, iCloud can sync your saved server list. API keys are not
+          included in that sync.
         </p>
       </section>
 
@@ -60,7 +61,7 @@ const updated = 'December 16, 2026';
           <h2>2. Scope</h2>
           <p>This Privacy Policy applies to:</p>
           <ul>
-            <li>the SnapDog Client mobile apps;</li>
+            <li>the SnapDog apps for Apple platforms and Android;</li>
             <li>the website <a href="https://snapdog.cc">snapdog.cc</a>;</li>
             <li>the hosted demo service;</li>
             <li>downloads served from updates.snapdog.cc.</li>
@@ -68,11 +69,11 @@ const updated = 'December 16, 2026';
         </section>
 
         <section>
-          <h2>3. SnapDog Client App</h2>
+          <h2>3. SnapDog Apps</h2>
           <p>
-            The SnapDog Client app can be used without a SnapDog account and without any external service operated by us.
-            In normal operation, the app connects only to the SnapDog server selected by you, for example a server in
-            your home network.
+            The SnapDog app can be used without a SnapDog account and without any external service operated by us.
+            To control playback, the app connects to the SnapDog server you select, for example a server in your home
+            network.
           </p>
           <p>The app may process data locally on your device or with your own SnapDog server, such as:</p>
           <ul>
@@ -90,7 +91,22 @@ const updated = 'December 16, 2026';
         </section>
 
         <section>
-          <h2>3a. Optional Purchase: SnapDog Pro</h2>
+          <h2>3a. iCloud Server List Sync</h2>
+          <p>
+            On supported Apple devices, SnapDog uses Apple's iCloud key-value storage to keep your saved server list
+            and selected server in sync across devices using the same Apple Account. The synced data include server
+            names and URLs, server identifiers, whether an entry was added manually, and the last connection time.
+            API keys are stored separately in the device's Keychain and are not included in the server-list sync.
+            If iCloud is unavailable, the app can use its local copy.
+          </p>
+          <p>
+            SnapDogRocks does not receive or have access to your iCloud server list. Apple processes the synced data
+            through iCloud under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>3b. Optional Purchase: SnapDog Pro</h2>
           <p>
             The free version of the app connects to one server and one zone. SnapDog Pro is an optional one-time
             purchase that removes this limit. The purchase is handled by Apple through the App Store on iOS, iPadOS,
@@ -103,8 +119,9 @@ const updated = 'December 16, 2026';
         <section>
           <h2>4. Optional Demo Service</h2>
           <p>
-            The hosted demo is provided for app-store review. Some app versions may offer an option that connects to it.
-            The following information applies whenever your app connects to the hosted demo.
+            In SnapDog 0.5.2 on Apple platforms, the built-in Demo Mode uses bundled sample data and works offline.
+            The hosted demo is separate and is provided for app-store review. The following information applies only
+            if the app connects to the hosted demo.
           </p>
           <p>
             The demo uses mock data only. You cannot enter free-form personal content. Interactions such as play, pause,
@@ -184,7 +201,7 @@ const updated = 'December 16, 2026';
         <section>
           <h2>9. Retention</h2>
           <p>
-            The SnapDog Client app does not transmit normal-use app data to us. The optional demo keeps mock interaction
+            The SnapDog app does not transmit normal-use app data to us. The optional demo keeps mock interaction
             state only in memory and does not persist it. We do not operate our own analytics or tracking logs for the
             app or website.
           </p>
@@ -218,7 +235,7 @@ const updated = 'December 16, 2026';
         <section>
           <h2>12. App Store and Play Store Notes</h2>
           <p>
-            SnapDog Client is intended to work without collecting personal data for SnapDogRocks in normal use. The app
+            SnapDog is intended to work without collecting personal data for SnapDogRocks in normal use. The app
             does not track users across apps or websites and does not sell or share personal data for advertising.
           </p>
           <p>
